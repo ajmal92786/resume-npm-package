@@ -1,0 +1,12 @@
+{
+  "name": "mohd-ajmal-raza",
+  "version": "1.0.3",
+  "type": "module",
+  "description": "My resume published as an npm package",
+  "bin": {
+    "mohd-ajmal-raza": "index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0"
+  }
+}
